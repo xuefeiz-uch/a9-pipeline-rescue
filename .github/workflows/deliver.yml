@@ -145,6 +145,9 @@ jobs:
   release:
     name: Release
     needs: deploy-prod
+    permissions:
+      contents: write       # create the tag and the release
+      pull-requests: read   # list merged PRs for the notes
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
