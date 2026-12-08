@@ -19,6 +19,7 @@ on:
 permissions:
   contents: read
   pull-requests: read
+  id-token: write       # keyless login: lets the job request an OIDC token for google-github-actions/auth
 
 concurrency:
   group: deliver-${{ github.ref }}
